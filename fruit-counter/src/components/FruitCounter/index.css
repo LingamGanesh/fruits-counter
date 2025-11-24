@@ -1,0 +1,119 @@
+/* ===== Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+/* ===== Background ===== */
+.main-container {
+  min-height: 100vh;
+  width: 100vw;
+  background: radial-gradient(circle at 20% 20%, #ff6bcb 0%, #ffffff10 50%),
+              radial-gradient(circle at 80% 30%, #6a85f1 0%, #ffffff10 55%),
+              radial-gradient(circle at 50% 80%, #41e3d8 0%, #ffffff10 50%),
+              linear-gradient(135deg, #0f0f1b, #1b1b2f);
+  background-blend-mode: screen, overlay, normal, normal;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  animation: bgMove 12s infinite alternate ease-in-out;
+}
+
+/* Background Floating Animation */
+@keyframes bgMove {
+  0% { background-position: 0% 0%, 100% 0%, 50% 100%, 0% 0%; }
+  100% { background-position: 100% 100%, 0% 50%, 50% 0%, 100% 100%; }
+}
+
+/* ===== Premium Card ===== */
+.Fruits-container {
+  width: 680px;
+  padding: 45px 40px;
+  background: #ffffff;
+  border-radius: 26px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+/* ===== Heading ===== */
+.main-heading {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 40px;
+  line-height: 1.4;
+}
+
+.main-heading span {
+  background: linear-gradient(135deg, #ff0077, #ff9900, #ffd200);
+  -webkit-background-clip: text;
+  color: transparent;
+  font-weight: 900;
+  font-size: 40px;
+}
+
+/* ===== Fruit Buttons Container ===== */
+.fruit-button-container {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+}
+
+/* ===== Fruit Images ===== */
+.img {
+  width: 170px;
+  border-radius: 16px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.3));
+  animation: float 4s ease-in-out infinite;
+}
+
+/* 3D Hover Effect */
+.img:hover {
+  transform: rotateY(15deg) rotateX(10deg) scale(1.08);
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.4),
+              0 0 30px rgba(255, 255, 255, 0.1);
+}
+
+/* Floating Animation */
+@keyframes float {
+  0% { transform: translateY(0px) rotateX(0deg); }
+  50% { transform: translateY(-10px) rotateX(5deg); }
+  100% { transform: translateY(0px) rotateX(0deg); }
+}
+
+/* ===== Buttons ===== */
+button {
+  margin-top: 20px;
+  width: 160px;
+  padding: 14px 0;
+  font-size: 18px;
+  font-weight: 700;
+  border: none;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(238, 9, 121, 0.45);
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 32px rgba(238, 9, 121, 0.55);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* ===== Fade In Animation ===== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0px); }
+}
